@@ -128,6 +128,7 @@
 | [0283-move-zeroes](https://github.com/Sneha-0409/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Sneha-0409/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sneha-0409/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Sneha-0409/Leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Sneha-0409/Leetcode/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Sneha-0409/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Sneha-0409/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -190,6 +191,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Sneha-0409/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Sneha-0409/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sneha-0409/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/Sneha-0409/Leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Sneha-0409/Leetcode/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/Sneha-0409/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Sneha-0409/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -393,6 +395,7 @@
 | [0022-generate-parentheses](https://github.com/Sneha-0409/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sneha-0409/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0119-pascals-triangle-ii](https://github.com/Sneha-0409/Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0392-is-subsequence](https://github.com/Sneha-0409/Leetcode/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/Sneha-0409/Leetcode/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Sneha-0409/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Sneha-0409/Leetcode/tree/master/0877-stone-game) |
