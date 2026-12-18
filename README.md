@@ -385,6 +385,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Sneha-0409/Leetcode/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/Sneha-0409/Leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/Sneha-0409/Leetcode/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/Sneha-0409/Leetcode/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/Sneha-0409/Leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -530,6 +531,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sneha-0409/Leetcode/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Sneha-0409/Leetcode/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sneha-0409/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [1763-longest-nice-substring](https://github.com/Sneha-0409/Leetcode/tree/master/1763-longest-nice-substring) |
 ## Boyer–Moore Majority Vote Algorithm
