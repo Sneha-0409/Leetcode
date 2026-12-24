@@ -260,6 +260,7 @@
 | [0202-happy-number](https://github.com/Sneha-0409/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Sneha-0409/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Sneha-0409/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Sneha-0409/Leetcode/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Sneha-0409/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sneha-0409/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Sneha-0409/Leetcode/tree/master/0728-self-dividing-numbers) |
@@ -631,4 +632,8 @@
 | [0503-next-greater-element-ii](https://github.com/Sneha-0409/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/Sneha-0409/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sneha-0409/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sneha-0409/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
