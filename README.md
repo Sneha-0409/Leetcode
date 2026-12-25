@@ -12,6 +12,7 @@
 | [0136-single-number](https://github.com/Sneha-0409/Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Sneha-0409/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sneha-0409/Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sneha-0409/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sneha-0409/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Sneha-0409/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -258,6 +259,7 @@
 | [0066-plus-one](https://github.com/Sneha-0409/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Sneha-0409/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sneha-0409/Leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Sneha-0409/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Sneha-0409/Leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Sneha-0409/Leetcode/tree/master/0319-bulb-switcher) |
@@ -319,6 +321,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 | [2843-count-symmetric-integers](https://github.com/Sneha-0409/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sneha-0409/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sneha-0409/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -501,6 +504,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sneha-0409/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Sneha-0409/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
@@ -638,4 +642,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sneha-0409/Leetcode/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
