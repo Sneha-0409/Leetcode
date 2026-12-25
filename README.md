@@ -279,6 +279,7 @@
 | [1927-sum-game](https://github.com/Sneha-0409/Leetcode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Sneha-0409/Leetcode/tree/master/2029-stone-game-ix) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Sneha-0409/Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
+| [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
 | [2485-find-the-pivot-integer](https://github.com/Sneha-0409/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Sneha-0409/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2843-count-symmetric-integers](https://github.com/Sneha-0409/Leetcode/tree/master/2843-count-symmetric-integers) |
@@ -322,6 +323,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
+| [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
 | [2843-count-symmetric-integers](https://github.com/Sneha-0409/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sneha-0409/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sneha-0409/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -505,6 +507,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
+| [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sneha-0409/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Sneha-0409/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
@@ -615,10 +618,12 @@
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sneha-0409/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sneha-0409/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Binary Search Tree
 |  |
 | ------- |
