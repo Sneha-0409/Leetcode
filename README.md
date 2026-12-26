@@ -72,6 +72,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/Sneha-0409/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2460-apply-operations-to-an-array](https://github.com/Sneha-0409/Leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Sneha-0409/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Sneha-0409/Leetcode/tree/master/2761-prime-pairs-with-target-sum) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Sneha-0409/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2942-find-words-containing-character](https://github.com/Sneha-0409/Leetcode/tree/master/2942-find-words-containing-character) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Sneha-0409/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -282,6 +283,7 @@
 | [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
 | [2485-find-the-pivot-integer](https://github.com/Sneha-0409/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Sneha-0409/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Sneha-0409/Leetcode/tree/master/2761-prime-pairs-with-target-sum) |
 | [2843-count-symmetric-integers](https://github.com/Sneha-0409/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sneha-0409/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sneha-0409/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -324,6 +326,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Sneha-0409/Leetcode/tree/master/2761-prime-pairs-with-target-sum) |
 | [2843-count-symmetric-integers](https://github.com/Sneha-0409/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sneha-0409/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sneha-0409/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -508,6 +511,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/Sneha-0409/Leetcode/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/Sneha-0409/Leetcode/tree/master/2427-number-of-common-factors) |
+| [2761-prime-pairs-with-target-sum](https://github.com/Sneha-0409/Leetcode/tree/master/2761-prime-pairs-with-target-sum) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sneha-0409/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Sneha-0409/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
