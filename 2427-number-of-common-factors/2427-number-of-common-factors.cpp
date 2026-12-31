@@ -8,9 +8,10 @@ public:
                 cnt++;
             if(i != n/i){
                 cnt++;
-                }
+            }
             }
         }
         return cnt;
     }
 };
+
